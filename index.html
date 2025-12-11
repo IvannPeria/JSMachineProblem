@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript Machine Problems</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <h1>Machine Problem 1: ReplaceAll</h1>
+    <p>Replace all occurrences of space with no space.</p>
+
+    <h3>Enter a String:</h3>
+    <input type="text" id="replaceTxtInput" placeholder="e.g., ba l am an">
+    <input type="button" value="Submit" onclick="replaceSpace()">
+
+    <h3>Result:</h3>
+    <p id="replaceTxtResult">The result will be displayed here!</p>
+
+    <hr>
+
+    <h1>Machine Problem 2: SearchWord</h1>
+    <p>Check if a word exists in the given sentence. Display "Found" or "Not Found".</p>
+
+    <h3>Enter a Sentence:</h3>
+    <input type="text" id="searchSentenceInput" placeholder="e.g., JavaScript is easy">
+    <h3>Enter Word to Search:</h3>
+    <input type="text" id="searchWordInput" placeholder="e.g., easy">
+    <input type="button" value="Submit" onclick="searchWord()">
+
+    <h3>Result:</h3>
+    <p id="searchWordResult">The result will be displayed here!</p>
+
+    <hr>
+
+    <h1>Machine Problem 3: ReplaceWord</h1>
+    <p>Replace the first occurrence of a word in a sentence.</p>
+
+    <h3>Enter a Sentence:</h3>
+    <input type="text" id="replaceSentenceInput" placeholder="e.g., I love PHP">
+    <h3>Word to Replace (Old):</h3>
+    <input type="text" id="oldWordInput" placeholder="e.g., PHP">
+    <h3>Replacement Word (New):</h3>
+    <input type="text" id="newWordInput" placeholder="e.g., JavaScript">
+    <input type="button" value="Submit" onclick="replaceFirstWord()">
+
+    <h3>Result:</h3>
+    <p id="replaceWordResult">The result will be displayed here!</p>
+
+    <hr>
+
+    <h1>Machine Problem 4: CountCharacters</h1>
+    <p>Count the number of characters (excluding leading/trailing spaces).</p>
+
+    <h3>Enter Text:</h3>
+    <input type="text" id="countCharInput" placeholder="e.g.,   Hello World  ">
+    <input type="button" value="Submit" onclick="countCharacters()">
+
+    <h3>Result:</h3>
+    <p id="countCharResult">The result will be displayed here!</p>
+
+    <hr>
+
+    <h1>Machine Problem 5: EmailCheck</h1>
+    <p>Check if the input is a valid email (must contain the @ symbol).</p>
+
+    <h3>Enter an Email:</h3>
+    <input type="text" id="emailInput" placeholder="e.g., student@email.com">
+    <input type="button" value="Submit" onclick="checkEmail()">
+
+    <h3>Result:</h3>
+    <p id="emailResult">The result will be displayed here!</p>
+
+    <script src="assets/js/script.js"></script>
+
+</body>
+</html>
